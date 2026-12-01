@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator Dashboard | UniCare Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="admin-area">
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="brand"><span>UniCare</span></div>
+            <p class="sidebar-label">ADMIN</p>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html" class="active">Dashboard</a>
+                <a href="users.html">Students</a>
+                <a href="staff-management.html">Staff accounts</a>
+                <a href="reports.html">Reports</a>
+                <a href="audit-log.html">Audit log</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p class="sidebar-label">ACCOUNT</p>
+                <a href="#" id="logoutButton">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1>Administrator Dashboard</h1>
+                    <p class="dashboard-date" id="todayLabel"></p>
+                </div>
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileInitial">A</div>
+                    <div>
+                        <h4 id="profileName">Admin</h4>
+                        <p>Admin Account</p>
+                    </div>
+                </div>
+            </header>
+
+            <p id="pageFeedback" class="message" role="status"></p>
+
+            <section class="stats-grid">
+                <article class="stat-card dashboard-stat">
+                    <h3>Students</h3>
+                    <p id="sStudents">0</p>
+                    <span>Registered</span>
+                </article>
+                <article class="stat-card dashboard-stat">
+                    <h3>Active staff</h3>
+                    <p id="sStaff">0</p>
+                    <span>Can sign in</span>
+                </article>
+                <article class="stat-card dashboard-stat">
+                    <h3>Appointments</h3>
+                    <p id="sAppointments">0</p>
+                    <span>All time</span>
+                </article>
+                <article class="stat-card dashboard-stat">
+                    <h3>Today</h3>
+                    <p id="sToday">0</p>
+                    <span>Appointments today</span>
+                </article>
+            </section>
+
+            <section class="chart-grid">
+                <article class="content-card">
+                    <h3>Appointments per month</h3>
+                    <div id="chartMonth"></div>
+                </article>
+                <article class="content-card">
+                    <h3>Appointments by status</h3>
+                    <div id="chartStatus"></div>
+                </article>
+            </section>
+
+            <p class="privacy-note">Admin views show accounts and aggregate counts only. Individual medical records are not shown here.</p>
+
+            <footer class="dashboard-footer">Copyright 2026 UniCare University Dispensary Management System, Kiriri</footer>
+        </main>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/charts.js"></script>
+    <script src="../../js/admin/common.js"></script>
+    <script src="../../js/admin/dashboard.js"></script>
+</body>
+</html>

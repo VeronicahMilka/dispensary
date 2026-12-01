@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students | UniCare Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="admin-area">
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="brand"><span>UniCare</span></div>
+            <p class="sidebar-label">ADMIN</p>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="users.html" class="active">Students</a>
+                <a href="staff-management.html">Staff accounts</a>
+                <a href="reports.html">Reports</a>
+                <a href="audit-log.html">Audit log</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p class="sidebar-label">ACCOUNT</p>
+                <a href="#" id="logoutButton">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1>Students</h1>
+                    <p class="dashboard-date">Student accounts (no medical information).</p>
+                </div>
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileInitial">A</div>
+                    <div>
+                        <h4 id="profileName">Admin</h4>
+                        <p>Admin Account</p>
+                    </div>
+                </div>
+            </header>
+
+            <p id="pageFeedback" class="message" role="status"></p>
+
+            <section class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Student accounts</h2>
+                        <p>Search by name, student number or email.</p>
+                    </div>
+                    <input id="userSearch" placeholder="Search" aria-label="Search students">
+                </div>
+                <div class="content-card table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Student number</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Programme</th>
+                                <th>Year</th>
+                                <th>Registered</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userRows"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">Copyright 2026 UniCare University Dispensary Management System, Kiriri</footer>
+        </main>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/charts.js"></script>
+    <script src="../../js/admin/common.js"></script>
+    <script src="../../js/admin/users.js"></script>
+</body>
+</html>

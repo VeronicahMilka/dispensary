@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Log | UniCare Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="admin-area">
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="brand"><span>UniCare</span></div>
+            <p class="sidebar-label">ADMIN</p>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="users.html">Students</a>
+                <a href="staff-management.html">Staff accounts</a>
+                <a href="reports.html">Reports</a>
+                <a href="audit-log.html" class="active">Audit log</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p class="sidebar-label">ACCOUNT</p>
+                <a href="#" id="logoutButton">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1>Audit Log</h1>
+                    <p class="dashboard-date">Recent sign-ins, account changes and access to clinical records.</p>
+                </div>
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileInitial">A</div>
+                    <div>
+                        <h4 id="profileName">Admin</h4>
+                        <p>Admin Account</p>
+                    </div>
+                </div>
+            </header>
+
+            <p id="pageFeedback" class="message" role="status"></p>
+
+            <section class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent activity</h2>
+                        <p>Latest 200 events.</p>
+                    </div>
+                </div>
+                <div class="content-card table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>When</th>
+                                <th>User</th>
+                                <th>Role</th>
+                                <th>Action</th>
+                                <th>Detail</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditRows"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">Copyright 2026 UniCare University Dispensary Management System, Kiriri</footer>
+        </main>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/charts.js"></script>
+    <script src="../../js/admin/common.js"></script>
+    <script src="../../js/admin/audit.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | UniCare Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="admin-area">
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="brand"><span>UniCare</span></div>
+            <p class="sidebar-label">ADMIN</p>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="users.html">Students</a>
+                <a href="staff-management.html">Staff accounts</a>
+                <a href="reports.html" class="active">Reports</a>
+                <a href="audit-log.html">Audit log</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p class="sidebar-label">ACCOUNT</p>
+                <a href="#" id="logoutButton">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1>Reports</h1>
+                    <p class="dashboard-date">Aggregate dispensary activity (no individual records).</p>
+                </div>
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileInitial">A</div>
+                    <div>
+                        <h4 id="profileName">Admin</h4>
+                        <p>Admin Account</p>
+                    </div>
+                </div>
+            </header>
+
+            <p id="pageFeedback" class="message" role="status"></p>
+
+            <section class="chart-grid">
+                <article class="content-card">
+                    <h3>Appointments per month</h3>
+                    <div id="chartMonth"></div>
+                </article>
+                <article class="content-card">
+                    <h3>Appointments by service</h3>
+                    <div id="chartService"></div>
+                </article>
+                <article class="content-card">
+                    <h3>Screening wellbeing</h3>
+                    <div id="chartWellbeing"></div>
+                </article>
+                <article class="content-card">
+                    <h3>Prescriptions by status</h3>
+                    <div id="chartRx"></div>
+                </article>
+                <article class="content-card">
+                    <h3>Messages by status</h3>
+                    <div id="chartMsg"></div>
+                </article>
+            </section>
+
+            <section class="stats-grid">
+                <article class="stat-card dashboard-stat">
+                    <h3>Screenings</h3>
+                    <p id="rScreenings">0</p>
+                    <span>Submitted</span>
+                </article>
+                <article class="stat-card dashboard-stat">
+                    <h3>Prescriptions</h3>
+                    <p id="rRx">0</p>
+                    <span>Issued</span>
+                </article>
+                <article class="stat-card dashboard-stat">
+                    <h3>Messages</h3>
+                    <p id="rMsg">0</p>
+                    <span>All conversations</span>
+                </article>
+            </section>
+
+            <footer class="dashboard-footer">Copyright 2026 UniCare University Dispensary Management System, Kiriri</footer>
+        </main>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/charts.js"></script>
+    <script src="../../js/admin/common.js"></script>
+    <script src="../../js/admin/reports.js"></script>
+</body>
+</html>

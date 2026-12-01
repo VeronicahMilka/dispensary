@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Screenings | UniCare Staff</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/staff.css">
+</head>
+<body class="staff-area">
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="brand"><span>UniCare</span></div>
+            <p class="sidebar-label">STAFF</p>
+            <nav class="sidebar-nav">
+                <a href="staff-dashboard.html">Dashboard</a>
+                <a href="appointments.html">Appointments<span class="nav-dot" id="navPending" hidden>0</span></a>
+                <a href="students.html">Students</a>
+                <a href="messages.html">Messages<span class="nav-dot" id="navMessages" hidden>0</span></a>
+                <a href="screenings.html" class="active">Screenings</a>
+                <a href="prescriptions.html">Prescriptions</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p class="sidebar-label">ACCOUNT</p>
+                <a href="#" id="logoutButton">Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h1>Health Screenings</h1>
+                    <p class="dashboard-date">Private health information: access only for care-related purposes.</p>
+                </div>
+                <div class="profile-summary">
+                    <div class="profile-avatar" id="profileInitial">S</div>
+                    <div>
+                        <h4 id="profileName">Staff</h4>
+                        <p>Staff Account</p>
+                    </div>
+                </div>
+            </header>
+
+            <p id="pageFeedback" class="message" role="status"></p>
+
+            <section class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Screening submissions</h2>
+                        <p>Each time this list is opened it is recorded in the audit log.</p>
+                    </div>
+                </div>
+                <div class="content-card table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student</th>
+                                <th>Date</th>
+                                <th>Wellbeing</th>
+                                <th>Allergies</th>
+                                <th>Conditions</th>
+                                <th>Concerns</th>
+                            </tr>
+                        </thead>
+                        <tbody id="screeningRows"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">Copyright 2026 UniCare University Dispensary Management System, Kiriri</footer>
+        </main>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/charts.js"></script>
+    <script src="../../js/staff/common.js"></script>
+    <script src="../../js/staff/screenings.js"></script>
+</body>
+</html>
