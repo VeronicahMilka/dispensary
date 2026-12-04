@@ -51,7 +51,7 @@ public class SecurityConfig {
             .securityContext(context ->
                 context.securityContextRepository(securityContextRepository)
             )
-            .httpBasic(Customizer.withDefaults())
+            .httpBasic(httpBasic -> httpBasic.disable())
             .formLogin(form -> form.disable())
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
